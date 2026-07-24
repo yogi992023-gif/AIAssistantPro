@@ -2,16 +2,8 @@ package com.yogi.myapplication.presentation.home
 
 sealed interface HomeEffect {
 
-    data class Navigate(
+    data class Navigate(val route: String) : HomeEffect
 
-        val route: String
-
-    ) : HomeEffect
-
-    data class ShowToast(
-
-        val message: String
-
-    ) : HomeEffect
+    data class ShowToast(val message: String) : HomeEffect
 
 }
